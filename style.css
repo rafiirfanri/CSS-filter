@@ -1,0 +1,16 @@
+/* img{
+    filter: blur(10px);
+} */
+ .img1{
+filter: brightness(200%) contrast(200%);
+
+ }
+ .img2{
+/* filter: grayscale(70%); */
+filter: sepia(80%);
+
+ }
+ .img3{
+    /* filter: invert(1); */
+    filter: opacity(40%);
+ }
